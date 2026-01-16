@@ -29,7 +29,7 @@ This decouples producers and consumers and makes it easier to add new consumers 
 
 ## How it works (code walkthrough)
 
-(Link to the publish soon)
+You can find the explanation in detail in my blog post: [How to Build a Pub/Sub System from Scratch (and Understand How It Really Works)](https://medium.com/@_RR/d6d05c81de8d)
 
 ## Requirements
 
